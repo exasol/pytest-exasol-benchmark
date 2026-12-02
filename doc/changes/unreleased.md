@@ -61,6 +61,7 @@ them with the history, detecting regressions and suspicious speedups.
 * #47: Removed support for Python 3.10 and updated exasol-toolbox 12.0.0
 * #19: Moved `aggregate_collection` from `comparison` to the new module `aggregation`,
   so `store_history` can validate test sets
+* Removed support for Python < 3.11.5 and update exasol-toolbox to 13.0.0
 
 ## Dependency Updates
 
